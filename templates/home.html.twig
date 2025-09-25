@@ -1,0 +1,14 @@
+{% extends 'base.html.twig' %}
+{% block title %}AGENCY - Home Page{% endblock %}
+{% block description %}Agency est une agence de création digitale et web. Booster votre présence en ligne avec nos services sur mesure et personnalisés.{% endblock %}
+{% block body %}
+<section class="m-20 flex flex-col justify-center items-center">
+    <section class="bg-[url(/public/images/people.png)] bg-cover bg-center w-full ">
+        <article class=" flex flex-col gap-6 border p-10 rounded-lg  ">
+            <h1 class="sm:text-5xl font-bold  capitalize">{{ page_Title }}</h1>
+            <p class="mt-4 text-xl">Créons ensemble des expériences digitales uniques</p>
+            <p class="mt-4 text-xl">Nous sommes une agence à taille humaine, dédiée à la création de solutions digitales sur mesure. Notre équipe d'experts est là pour vous accompagner à chaque étape de votre projet.</p>
+        </article>
+    </section>
+</section>
+{% endblock %}
